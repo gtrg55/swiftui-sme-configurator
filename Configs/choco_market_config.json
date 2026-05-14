@@ -1,0 +1,26 @@
+{
+  "id": "choco-market-001-demo",
+  "business_type": "niche_market",
+  "brand_name": "ChocoMarket",
+  "tagline": "Премиальный шоколад от лучших плантаций мира",
+
+  "brand_color": "#3E1C00",
+  "accent_color": "#C9A84C",
+  "logo_url": null,
+
+  "contact_phone": "+7 (495) 000-33-44",
+  "contact_address": "г. Москва, Патриаршие пруды, д. 3",
+  "website_url": "https://chocomarket.demo",
+
+  "active_modules": [
+    "catalog",
+    "cart",
+    "loyalty_program",
+    "push_notifications",
+    "product_reviews"
+  ],
+
+  "api_base_url": "https://api.demo.swiftui-sme.ru/v1",
+
+  "_comment": "ChocoMarket niche marketplace template — dark chocolate + gold palette. Demonstrates SPL variability: same Core Engine, radically different UI. View = f(this config)."
+}
