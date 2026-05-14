@@ -1,0 +1,25 @@
+{
+  "id": "barber-001-demo",
+  "business_type": "barber_service",
+  "brand_name": "Black Blade Barbershop",
+  "tagline": "Мастерство. Стиль. Традиции.",
+
+  "brand_color": "#1A1A1A",
+  "accent_color": "#D4AF37",
+  "logo_url": null,
+
+  "contact_phone": "+7 (499) 000-11-22",
+  "contact_address": "г. Москва, ул. Китай-город, д. 1",
+  "website_url": null,
+
+  "active_modules": [
+    "booking",
+    "loyalty_program",
+    "push_notifications",
+    "staff_profiles"
+  ],
+
+  "api_base_url": "https://api.demo.swiftui-sme.ru/v1",
+
+  "_comment": "BarberService template — monochrome dark palette. Modules: booking + loyalty + push. View = f(this config)."
+}
