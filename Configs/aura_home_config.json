@@ -1,0 +1,26 @@
+{
+  "id": "aura-home-001-demo",
+  "business_type": "ecommerce",
+  "brand_name": "AURA Home",
+  "tagline": "Атмосфера уюта для вашего дома",
+
+  "brand_color": "#9B5B77",
+  "accent_color": "#D4A5B5",
+  "logo_url": null,
+
+  "contact_phone": "+7 (495) 000-22-33",
+  "contact_address": "г. Москва, Садовое кольцо, д. 10",
+  "website_url": "https://aura-home.demo",
+
+  "active_modules": [
+    "catalog",
+    "cart",
+    "loyalty_program",
+    "product_reviews",
+    "push_notifications"
+  ],
+
+  "api_base_url": "https://api.demo.swiftui-sme.ru/v1",
+
+  "_comment": "AuraHome e-commerce template — rose-gold palette. Modules: catalog + cart + loyalty + reviews + push. View = f(this config)."
+}
